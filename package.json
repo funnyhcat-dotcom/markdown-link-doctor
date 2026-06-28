@@ -1,0 +1,21 @@
+{
+  "name": "markdown-link-doctor",
+  "version": "0.1.0",
+  "description": "Check Markdown local links, images, and anchors before they break on GitHub.",
+  "type": "module",
+  "bin": {
+    "markdown-link-doctor": "bin/markdown-link-doctor.js",
+    "mdlinkdoc": "bin/markdown-link-doctor.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node bin/markdown-link-doctor.js --help && node bin/markdown-link-doctor.js examples --format text && node bin/markdown-link-doctor.js examples --format json > /tmp/markdown-link-doctor.json && node -e \"JSON.parse(require('fs').readFileSync('/tmp/markdown-link-doctor.json','utf8'))\""
+  },
+  "keywords": ["markdown", "links", "readme", "cli", "developer-tools", "docs", "github"],
+  "author": "Funny HCat",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/markdown-link-doctor.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/markdown-link-doctor/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/markdown-link-doctor#readme"
+}

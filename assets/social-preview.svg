@@ -1,0 +1,11 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="640" rx="48" fill="#0B1020"/>
+  <circle cx="1070" cy="140" r="180" fill="#60A5FA" opacity="0.2"/>
+  <circle cx="190" cy="520" r="230" fill="#F472B6" opacity="0.16"/>
+  <text x="90" y="180" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="72" font-weight="700">markdown-link-doctor</text>
+  <text x="94" y="270" fill="#BFDBFE" font-family="Arial, sans-serif" font-size="36">Fix README links before users click them</text>
+  <rect x="94" y="345" width="800" height="170" rx="22" fill="#020617" stroke="#334155"/>
+  <text x="130" y="405" fill="#FCA5A5" font-family="Menlo, monospace" font-size="27">! docs/missing.md not found</text>
+  <text x="130" y="455" fill="#FCA5A5" font-family="Menlo, monospace" font-size="27">! #not-real anchor missing</text>
+  <text x="130" y="505" fill="#86EFAC" font-family="Menlo, monospace" font-size="27">✓ local docs checked offline</text>
+</svg>
